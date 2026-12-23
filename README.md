@@ -5,5 +5,6 @@
 
 Here are some ideas to get you started:
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=NAMATAMAGO314)
+
 -->
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=NAMATAMAGO314)
